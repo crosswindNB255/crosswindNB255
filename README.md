@@ -10,7 +10,7 @@
 ## About Me
 
 - **Education:** Master's Student in Computer Science
-- **Research:** GAN-based Astronomical Image Super-Resolution
+- **Interests:** Machine Learning, Image Processing, Astronomy, 3D Modeling
 - **Activities:** Aviation Club (Licensed Glider Pilot), Yacht Club
 
 ## Research

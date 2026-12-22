@@ -9,7 +9,7 @@
 
 ## About Me
 
-- **Major:** Computer Science
+- **Education:** Master's Student in Computer Science
 - **Research:** GAN-based Astronomical Image Super-Resolution
 - **Activities:** Aviation Club (Licensed Glider Pilot), Yacht Club
 
@@ -18,8 +18,8 @@
 - **Astronomical Image Super-Resolution (University & Graduate School)**  
   Image super-resolution using GANs for morphological analysis of distant galaxies.
 
-- **Soundscape Generation (KOSEN)**  
-  Environmental sound generation using GANs.
+- **Image-based Soundscape Generation (KOSEN)**  
+  Generating environmental sounds from images using CNNs and GANs.
 
 ## Tech Stack
 
